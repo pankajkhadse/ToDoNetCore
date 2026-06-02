@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build outputs
+bin/
+obj/
+config.bat
+node_modules
